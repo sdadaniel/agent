@@ -1,0 +1,5 @@
+interface:
+  display_name: "Python Master Dev (Project)"
+  short_description: "프로젝트 기준 파이썬 시니어 개발 워크플로우"
+  default_prompt: "Use $python-master-dev to implement this Python change like a senior engineer."
+
